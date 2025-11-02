@@ -1,0 +1,55 @@
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file 'C:\Users\nikod\Downloads\XXX\common.gradle' line: 2
+
+* What went wrong:
+A problem occurred evaluating project ':1.21.4'.
+> Failed to apply plugin 'com.replaymod.preprocess'.
+   > A problem occurred configuring project ':1.21.3'.
+      > Could not resolve all files for configuration ':1.21.3:modImplementation'.
+         > Could not find com.github.sakura-ryoko:malilib:1.21.3-0.22.7.
+           Searched in the following locations:
+             - file:/C:/Users/nikod/Downloads/XXX/.gradle/loom-cache/remapped_mods/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - file:/C:/Users/nikod/.gradle/caches/fabric-loom/minecraftMaven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - file:/C:/Users/nikod/Downloads/XXX/.gradle/loom-cache/minecraftMaven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.fabricmc.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar
+             - https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar
+             - https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.terraformersmc.com/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://jitpack.io/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://pkgs.dev.azure.com/djtheredstoner/DevAuth/_packaging/public/maven/v1/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://masa.dy.fi/maven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://www.cursemaven.com/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.fallenbreath.me/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+           Required by:
+               project :1.21.3
+         > Could not find com.github.sakura-ryoko:malilib:1.21.3-0.22.7.
+           Searched in the following locations:
+             - file:/C:/Users/nikod/Downloads/XXX/.gradle/loom-cache/remapped_mods/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - file:/C:/Users/nikod/.gradle/caches/fabric-loom/minecraftMaven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - file:/C:/Users/nikod/Downloads/XXX/.gradle/loom-cache/minecraftMaven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.fabricmc.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar
+             - https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar
+             - https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.terraformersmc.com/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://jitpack.io/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://pkgs.dev.azure.com/djtheredstoner/DevAuth/_packaging/public/maven/v1/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://masa.dy.fi/maven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://www.cursemaven.com/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+             - https://maven.fallenbreath.me/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom
+           Required by:
+               project :1.21.3 > com.github.sakura-ryoko:litematica:1.21.3-0.20.6
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 38s

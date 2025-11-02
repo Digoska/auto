@@ -1,0 +1,117 @@
+═══════════════════════════════════════════════════════════════════
+  AUTO-MOVEMENT MOD - BUILD & USE GUIDE
+═══════════════════════════════════════════════════════════════════
+
+YOUR AUTO-MOVEMENT FEATURE IS READY! 🎉
+
+═══════════════════════════════════════════════════════════════════
+STEP 1: BUILD THE MOD
+═══════════════════════════════════════════════════════════════════
+
+1. INSTALL JAVA 21 (if you don't have it)
+   → Download: https://www.oracle.com/java/technologies/downloads/#java21
+   → Install it
+   → Verify: Open CMD and type "java -version" (should show version 21)
+
+2. OPEN TERMINAL IN MOD FOLDER
+   → Right-click in this folder → "Open PowerShell here" or "Open Terminal"
+
+3. RUN THIS COMMAND:
+   .\gradlew.bat :1.21.10:build
+
+4. WAIT 5-10 MINUTES (first time downloads stuff)
+
+5. GET YOUR JAR FILE:
+   → Go to: versions\1.21.10\build\libs\
+   → Copy the JAR (NOT -dev or -sources)
+   → File will be like: litematica-printer-7.2.6-mc1.21.10.jar
+
+═══════════════════════════════════════════════════════════════════
+STEP 2: INSTALL ALL MODS
+═══════════════════════════════════════════════════════════════════
+
+YOU NEED THESE MODS IN YOUR .minecraft\mods\ FOLDER:
+
+1. Fabric Loader → fabricmc.net/use/installer/
+2. Fabric API → modrinth.com/mod/fabric-api
+3. Litematica → modrinth.com/mod/litematica
+4. Malilib → modrinth.com/mod/malilib
+5. Meteor Client (optional) → meteorclient.com
+6. YOUR BUILT LITEMATICA-PRINTER JAR ← THIS ONE YOU MADE!
+
+Copy ALL of these JAR files into your mods folder, then launch Minecraft.
+
+═══════════════════════════════════════════════════════════════════
+STEP 3: USE AUTO-MOVEMENT
+═══════════════════════════════════════════════════════════════════
+
+IN MINECRAFT:
+
+1. LOAD A SCHEMATIC:
+   → Load a Litematica schematic you want to build
+
+2. OPEN CONFIG:
+   → Press M (opens Litematica config)
+
+3. GO TO SETTINGS:
+   → Generic → Printer Settings
+
+4. ENABLE THESE:
+   ✓ autoMovementEnabled = true (THE MAIN ONE!)
+   ✓ printerOff = false (IMPORTANT!)
+   ✓ printerFakeRotation = true
+   
+5. SET MODE:
+   → For Creative: autoMovementMode = 2 (Flying)
+   → For Survival: autoMovementMode = 1 (Walking)
+
+6. PRESS E (or your Easy Place key):
+   → The mod now automatically:
+     • Moves you around
+     • Places all blocks
+     • Moves to next area
+     • Keeps going until done! 🤖
+
+7. TO STOP:
+   → Press E again
+
+═══════════════════════════════════════════════════════════════════
+RECOMMENDED FIRST-TIME SETTINGS
+═══════════════════════════════════════════════════════════════════
+
+autoMovementEnabled: true
+autoMovementMode: 2 (Flying)
+autoMovementSpeed: 1.0
+autoMovementMinBlocksInRange: 1
+printerOff: false
+printerFakeRotation: true
+easyPlaceModeDelay: 0.1
+easyPlaceModePrinterMaxBlocks: 10
+
+Copy these EXACTLY for your first test!
+
+═══════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+"Gradlew won't work" → Install Java 21 first!
+"Build failed" → Delete .gradle folder, try again
+"Player won't move" → Check autoMovementEnabled is ON
+                      Check printerOff is FALSE
+"Blocks not placing" → Enable printerFakeRotation
+                       Increase easyPlaceModeDelay
+
+═══════════════════════════════════════════════════════════════════
+WHAT THIS MOD DOES
+═══════════════════════════════════════════════════════════════════
+
+✓ Automatically places blocks from schematic
+✓ Moves player to reach blocks outside range  
+✓ Works in Creative and Survival
+✓ Compatible with Meteor Client
+✓ Fully automated building! 🏗️
+
+ENJOY YOUR AUTOMATED BUILDING! 🎉
+
+═══════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,285 @@
+Initialized native services in: C:\Users\nikod\.gradle\native
+Initialized jansi services in: C:\Users\nikod\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\nikod\.gradle\daemon\8.14.3 Command: C:\Program Files\Java\jdk-21\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -Xmx6G -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -cp C:\Users\nikod\.gradle\wrapper\dists\gradle-8.14.3-bin\cv11ve7ro1n3o1j4so8xd9n66\gradle-8.14.3\lib\gradle-daemon-main-8.14.3.jar -javaagent:C:\Users\nikod\.gradle\wrapper\dists\gradle-8.14.3-bin\cv11ve7ro1n3o1j4so8xd9n66\gradle-8.14.3\lib\agents\gradle-instrumentation-agent-8.14.3.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.14.3
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 2.316 secs.
+The client will now receive all logging from the daemon (pid: 19708). The daemon log file: C:\Users\nikod\.gradle\daemon\8.14.3\daemon-19708.out.log
+Daemon will be stopped at the end of the build 
+Using 8 worker leases.
+Received JVM installation metadata from 'C:\Program Files\Java\jdk-21': {JAVA_HOME=C:\Program Files\Java\jdk-21, JAVA_VERSION=21.0.8, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=21.0.8+12-LTS-250, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=21.0.8+12-LTS-250, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\nikod\Downloads\XXX] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\nikod\Downloads\XXX\settings.gradle'.
+Projects loaded. Root project using build file 'C:\Users\nikod\Downloads\XXX\build.gradle'.
+Included projects: [root project 'XXX', project ':1.19.4', project ':1.20.1', project ':1.20.2', project ':1.20.4', project ':1.20.6', project ':1.21.0', project ':1.21.1', project ':1.21.10', project ':1.21.3', project ':1.21.4', project ':1.21.5', project ':1.21.8']
+
+> Configure project :
+Evaluating root project 'XXX' using build file 'C:\Users\nikod\Downloads\XXX\build.gradle'.
+Resolved plugin [id: 'fabric-loom', version: '1.11-SNAPSHOT', apply: false]
+Resolved plugin [id: 'com.replaymod.preprocess', version: 'd452ef7612', artifact: 'com.github.Fallen-Breath:preprocessor:d452ef7612']
+
+> Configure project :1.19.4
+Evaluating project ':1.19.4' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+rootNode: 1.19.4
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_19_4.1.19.4+build.1-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.20.1
+Evaluating project ':1.20.1' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.20.1\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_20_1.1.20.1+build.1-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.20.2
+Evaluating project ':1.20.2' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.20.2\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_20_2.1.20.2+build.1-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.20.4
+Evaluating project ':1.20.4' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.20.4\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_20_4.1.20.4+build.3-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.20.6
+Evaluating project ':1.20.6' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.20.6\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_20_6.1.20.6+build.3-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.21.0
+Evaluating project ':1.21.0' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.21.0\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_21.1.21+build.9-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.21.1
+Evaluating project ':1.21.1' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+file or directory 'C:\Users\nikod\Downloads\XXX\versions\1.21.1\build\preprocessed\main\resources', not found
+:setting up loom dependencies
+Mod dependency options: {"__inlineRefmap__":false,"__mappings__":"net.fabricmc.yarn.1_21_1.1.21.1+build.3-v2"}
+Applying installer data from C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar
+Found another installer JSON in (C:\Users\nikod\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.17.2\647622ac4163aad5ed5f79ccb532e31225562aa\fabric-loader-0.17.2.jar), ignoring
+Configuring compiler arguments for Java
+Adding mixin to classpath of AP config: annotationProcessor
+Adding mixin to classpath of AP config: testAnnotationProcessor
+Could not find refmap definition, will be using default name: litematica-printer-refmap.json
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.21.10
+Evaluating project ':1.21.10' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+
+> Configure project :1.21.3
+Evaluating project ':1.21.3' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Previous process has disowned the lock due to abrupt termination.
+Found existing cache lock file (ACQUIRED_PREVIOUS_OWNER_DISOWNED), rebuilding loom cache. This may have been caused by a failed or canceled build.
+Using cached Minecraft jars
+:Extracting server jar from bootstrap
+:merging jars
+:extracting yarn-1.21.3+build.2-v2.jar
+:merging mappings
+:merged mappings in 1.150 s
+Resource missing. [HTTP GET: https://maven.fabricmc.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP HEAD: https://libraries.minecraft.net/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.jar]
+Resource missing. [HTTP GET: https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://repo.maven.apache.org/maven2/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://maven.terraformersmc.com/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://jitpack.io/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://pkgs.dev.azure.com/djtheredstoner/DevAuth/_packaging/public/maven/v1/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://masa.dy.fi/maven/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://www.cursemaven.com/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://maven.terraformersmc.com/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://pkgs.dev.azure.com/djtheredstoner/DevAuth/_packaging/public/maven/v1/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+Resource missing. [HTTP GET: https://maven.fallenbreath.me/releases/com/github/sakura-ryoko/malilib/1.21.3-0.22.7/malilib-1.21.3-0.22.7.pom]
+sourcesJar task was not found, not remapping sources
+
+> Configure project :1.21.4
+Evaluating project ':1.21.4' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+
+> Configure project :1.21.5
+Evaluating project ':1.21.5' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+
+> Configure project :1.21.8
+Evaluating project ':1.21.8' using build file 'C:\Users\nikod\Downloads\XXX\common.gradle'.
+Fabric Loom: 1.11.8
+(kotlin.metadata.jvm.KotlinClassMetadata) with version (2.0.21-release-482) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-metadata-jvm/2.0.21/dd8294df485f71ba735d14173a286e3f3eef44f9/kotlin-metadata-jvm-2.0.21.jar)
+(org.objectweb.asm.ClassVisitor) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.8/dc19ecb3f7889b7860697215cae99c0f9b6f6b4b/asm-9.8.jar)
+(org.objectweb.asm.tree.analysis.Analyzer) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.8/b9747a320844b6cb1eacd90d8ecfd260a16c01d3/asm-analysis-9.8.jar)
+(org.objectweb.asm.commons.ClassRemapper) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-commons/9.8/36e4d212970388e5bd2c5180292012502df461bb/asm-commons-9.8.jar)
+(org.objectweb.asm.tree.ClassNode) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.8/18419ca5b77a2f81097c741e7872e6ab8d2f40d/asm-tree-9.8.jar)
+(org.objectweb.asm.util.ASMifier) with version (9.8) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.8/395f1c1f035258511f27bc9b2583d76e4b143f59/asm-util-9.8.jar)
+(com.google.gson.Gson) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar)
+(com.google.common.base.Preconditions) with version (null) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/33.0.0-jre/161ba27964a62f241533807a46b8711b13c1d94b/guava-33.0.0-jre.jar)
+(org.apache.commons.io.FileUtils) with version (2.15.1) was loaded from (/C:/Users/nikod/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar)
+Watched directory hierarchies: []
